@@ -4,3 +4,15 @@
 ul+ ul {
     color: aquamarine;
 } */
+ /* div#container > ul {
+    border: 1px solid black;
+} */
+ /* div[title]{
+    color: brown;
+} */
+ 
+/* .text, ul {
+    color: blue;} */
+    /* a[href*="img"] {
+    color: brown;
+} */
